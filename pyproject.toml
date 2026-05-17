@@ -1,0 +1,16 @@
+[project]
+name = "pal-and-hana"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "cryptography>=46.0.5",
+    "generative-ai-hub-sdk[all]>=4.12.4",
+    "hana-ml>=2.19",
+    "hdbcli>=2.19",
+    "ipykernel>=7.2.0",
+    "lime>=0.2.0.1",
+    "pypdf>=6.7.3",
+    "requests>=2.32.5",
+]
